@@ -1,0 +1,8 @@
+{
+  "name": "Miao Splendor - A Cultural Journey",
+  "description": "An immersive multimedia platform exploring the ancient history, exquisite costumes, unique architecture, and vibrant arts of the Miao people.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
